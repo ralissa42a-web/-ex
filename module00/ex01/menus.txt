@@ -1,0 +1,7 @@
+| Day | Dish | People | Fridge items used | Preparation time |
+|-----|------|--------|-------------------|------------------|
+| Day 1 | Creamy tomato pasta | 4 | Tomatoes, carrots, cheese | 25 minutes |
+| Day 2 | Chicken fried rice | 4 | Eggs, carrots, peppers | 30 minutes |
+| Day 3 | Nut-free chicken rice | 5 | Tomatoes, carrots, peppers | 30 minutes |
+| Day 4 | Potato omelette | 4 | Eggs, cheese, lettuce | 30 minutes |
+| Day 5 | Pita pizzas | 4 | Cheese, tomatoes, olives | 20 minutes |

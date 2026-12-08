@@ -1,0 +1,72 @@
+MESSAGE 1-----------------------------
+
+Tool used: ChatGPT
+
+Original prompt:
+write me an email for my boss
+
+Result:
+ChatGPT asked for further info and did not write any emails.
+
+Improved prompt:
+I am a project manager at Lumio, a company that makes lamps.
+My manager is Marek.
+Our company is moving its headquarters from Light City to Magrathea in 5 weeks.
+
+Write a professional email to Marek asking:
+What is the exact moving date and time?
+What should employees prepare?
+What moving costs are covered?
+Keep the email clear and polite.
+
+Result:
+ChatGPT provided a specific and professional email addressed to Marek. The email asks about the geiven qustions politly
+
+What made the difference:
+Adding context about my job, manager, and company move helped ChatGPT create a more relevant and useful email.
+
+MESSAGE 2---------------------------------------
+
+Tool used: ChatGPT
+
+Original prompt:
+dinner idea
+
+Result:
+ChatGPT suggested a general dinner idea based on preferred types
+
+Improved prompt:
+I live with my partner and our two children, aged 9 and 6.
+We are moving house in 5 weeks, so we are very busy.
+Our family likes simple homemade food, and our children do not like spicy meals.
+Suggest a quick and easy dinner for our family of 4 people.
+The meal should be easy to prepare between packing moving boxes.
+Include the ingredients and preparation instructions.
+
+Result:
+ChatGPT suggested an easy family dinner Creamy Chicken & Vegetable Pasta with ingredients and simple preparation steps. The suggestion considered the children's preferences and our limited time.
+
+What made the difference:
+Adding family details, food preferences,detailed and time constraints made the suggestion more appropriate for our situation.
+
+MESSAGE 3---------------------------------------------------
+
+Tool used: ChatGPT
+
+Original prompt:
+explain pensions
+
+Result:
+ChatGPT provided a general explanation of pensions, including the idea of receiving money after retirement.and the types ofthem . The explanation was not specifically adapted for a young child.
+
+Improved prompt:
+I am a parent of a 9-year-old child.
+My child is asking why their grandmother does not work anymore.
+Explain pensions in very simple words, as if you are talking to a 9-year-old child.
+Use an easy everyday example that a child can understand.
+
+Result:
+ChatGPT explained that a pension is money people receive when they are older and stop working. It used a simple example to help a child understand how people save and receive money for their later years.
+
+What made the difference:
+Specifying the child's age, the situation, and the required explanation style helped ChatGPT give a simpler and more understandable answer.
